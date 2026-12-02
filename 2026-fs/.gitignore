@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+
+# Puzzle inputs are personal and not committed.
+input/*
+!input/.gitkeep
+
+.fake
+TestResults/
+*.trx

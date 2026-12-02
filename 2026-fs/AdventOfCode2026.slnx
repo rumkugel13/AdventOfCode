@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AdventOfCode2026.fsproj" />
+  <Project Path="tests/AdventOfCode2026.Tests/AdventOfCode2026.Tests.fsproj" />
+</Solution>

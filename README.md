@@ -3,7 +3,7 @@
 This repository contains my solutions for the [Advent of Code](https://adventofcode.com/) puzzles.
 
 ## Years
-For now, there are seperate repos for each year:
+Solutions are grouped by year:
 
 - [2015](https://github.com/rumkugel13/AdventOfCode2015)
 - [2016](https://github.com/rumkugel13/AdventOfCode2016)
@@ -15,6 +15,7 @@ For now, there are seperate repos for each year:
 - [2022](https://github.com/rumkugel13/AdventOfCode2022)
 - [2023](https://github.com/rumkugel13/AdventOfCode2023)
 - 2024 (This Repo)
+- 2026 (This Repo)
 
 ### Languages
 
@@ -23,4 +24,5 @@ The year followed by one of the following denotes which language was used:
 - cs: C#
 - go: Golang
 - d: Dlang
+- fs: F#
 - maybe more in the future
