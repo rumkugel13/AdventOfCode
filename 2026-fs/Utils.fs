@@ -23,7 +23,7 @@ let inputPath (day: int) =
 let readLines (day: int) : string array = File.ReadAllLines(inputPath day)
 
 /// Read the input file for a day as one string.
-let readText (day: int) : string = File.ReadAllText(inputPath day)
+let readText (day: int) : string = File.ReadAllText(inputPath day).Trim()
 
 /// Split text into lines, handling both LF and CRLF and dropping a trailing
 /// empty line.

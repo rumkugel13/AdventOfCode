@@ -51,7 +51,7 @@ Replace the `failwith` bodies with your solution. The return type is inferred, s
 | Day | Part 1 | Part 2 |
 | --- | ------ | ------ |
 | 1   | ✅     | ✅     |
-| 2   | ?      | ?      |
+| 2   | ✅     | ✅     |
 | 3   | ?      | ?      |
 | 4   | ?      | ?      |
 | 5   | ?      | ?      |
@@ -62,3 +62,8 @@ Replace the `failwith` bodies with your solution. The return type is inferred, s
 | 10  | ?      | ?      |
 | 11  | ?      | ?      |
 | 12  | ?      | ?      |
+
+## AI disclaimer
+
+The project scaffold, build setup, and test harness were created with AI
+assistance. The puzzle solutions themselves are implemented by hand.
