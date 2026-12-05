@@ -52,9 +52,9 @@ Replace the `failwith` bodies with your solution. The return type is inferred, s
 | --- | ------ | ------ |
 | 1   | ✅     | ✅     |
 | 2   | ✅     | ✅     |
-| 3   | ?      | ?      |
-| 4   | ?      | ?      |
-| 5   | ?      | ?      |
+| 3   | ✅     | ✅     |
+| 4   | ✅     | ✅     |
+| 5   | ✅     | ✅     |
 | 6   | ?      | ?      |
 | 7   | ?      | ?      |
 | 8   | ?      | ?      |
