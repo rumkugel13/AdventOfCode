@@ -55,7 +55,7 @@ Replace the `failwith` bodies with your solution. The return type is inferred, s
 | 3   | ✅     | ✅     |
 | 4   | ✅     | ✅     |
 | 5   | ✅     | ✅     |
-| 6   | ?      | ?      |
+| 6   | ✅     | ✅     |
 | 7   | ?      | ?      |
 | 8   | ?      | ?      |
 | 9   | ?      | ?      |
